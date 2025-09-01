@@ -1,4 +1,4 @@
-# Hi, I'm Nikita Checnyaev! 👋
+# Hi, I'm Nikita Chernyaev! 👋
 
 **Java Developer | Spring Boot | Hibernate | PostgreSQL | RabbitMQ | CI/CD**
 
